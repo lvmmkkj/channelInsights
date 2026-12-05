@@ -1,0 +1,163 @@
+.vc-ci-tabs {
+    gap: 16px;
+    border-bottom: 1px solid var(--border-subtle);
+    margin-bottom: 12px;
+}
+
+.vc-ci-tab {
+    border-bottom: 2px solid transparent;
+    color: var(--interactive-normal);
+    cursor: pointer;
+    padding-bottom: 8px;
+}
+
+.vc-ci-tab:hover {
+    color: var(--interactive-hover);
+}
+
+.vc-ci-selected {
+    color: var(--interactive-active);
+    border-bottom-color: var(--brand-500);
+}
+
+.vc-ci-content {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding-bottom: 8px;
+}
+
+.vc-ci-section {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.vc-ci-section-title {
+    color: var(--header-secondary);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+}
+
+.vc-ci-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 8px;
+}
+
+.vc-ci-field {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 8px 10px;
+    border-radius: 8px;
+    background: var(--background-secondary);
+    border-left: 3px solid transparent;
+    min-width: 0;
+}
+
+.vc-ci-warn {
+    border-left-color: var(--status-warning, #f0b232);
+}
+
+.vc-ci-label {
+    color: var(--text-muted);
+    font-size: 12px;
+}
+
+.vc-ci-value {
+    color: var(--text-normal);
+    font-size: 14px;
+    font-weight: 500;
+    overflow-wrap: anywhere;
+    user-select: text;
+}
+
+.vc-ci-meter {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.vc-ci-meter-head {
+    display: flex;
+    justify-content: space-between;
+}
+
+.vc-ci-meter-track {
+    height: 8px;
+    border-radius: 4px;
+    background: var(--background-modifier-accent);
+    overflow: hidden;
+}
+
+.vc-ci-meter-fill {
+    height: 100%;
+    border-radius: 4px;
+    background: var(--brand-500);
+    transition: width 0.3s ease;
+}
+
+.vc-ci-full {
+    background: var(--status-danger, #da373c);
+}
+
+.vc-ci-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.vc-ci-chip {
+    padding: 3px 8px;
+    border-radius: 12px;
+    background: var(--background-secondary);
+    color: var(--text-normal);
+    font-size: 12px;
+}
+
+.vc-ci-note {
+    color: var(--text-muted);
+    font-size: 12px;
+    font-style: italic;
+}
+
+.vc-ci-role {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.vc-ci-role-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.vc-ci-role {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.vc-ci-role-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.vc-ci-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.vc-ci-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
